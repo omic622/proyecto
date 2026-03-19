@@ -1,0 +1,32 @@
+
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    }
+    .centrado {
+    text-align: center;
+    }
+
+    .carta {
+    border: 4px solid #2ae7f9;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #f8409c;
+    border-radius: 10px;
+    width: 200px;
+    color: white;
+    text-align: center;
+    }
+    .enlinea {
+    display: flex;
+    justify-content: space-around;
+    }
+    .titulo {
+    color: #0a0a0a;
+    font-size: 26px;
+    }
+    .menu {
+        color: #eb1bd6;
+        font-size: 26px;
+        }
